@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T06:38:57Z",
+  "generated_at": "2026-12-19T06:38:00Z",
   "races": [
     {
       "id": "cx-antwerpen-men",
@@ -485,6 +485,43 @@
           "account_required": true,
           "coverage_start_at": null,
           "web_url": "https://www.hbomax.com/",
+          "app_url": null
+        }
+      ]
+    },
+    {
+      "id": "cx-gavere-men",
+      "name": "UCI Cyclo-cross World Cup Gavere",
+      "stage": null,
+      "category": "men",
+      "start_at": "2026-12-26T14:10:00Z",
+      "finish_at": "2026-12-26T15:10:00Z",
+      "status": "scheduled",
+      "streams": [
+        {
+          "id": "vrt-max",
+          "broadcaster": "VRT MAX (VRT 1 / Sporza)",
+          "country": "BE",
+          "languages": [
+            "nl"
+          ],
+          "cost": "free",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.vrt.be/vrtmax/",
+          "app_url": null
+        },
+        {
+          "id": "flobikes",
+          "broadcaster": "FloBikes",
+          "country": "US",
+          "languages": [
+            "en"
+          ],
+          "cost": "subscription",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.flobikes.com/",
           "app_url": null
         }
       ]
