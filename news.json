@@ -1,7 +1,97 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T07:45:00Z",
+  "generated_at": "2026-12-24T07:45:13Z",
   "items": [
+    {
+      "id": "hansen-backs-rider-strike",
+      "headline": "Adam Hansen says he would back a rider strike over safety",
+      "summary": "CPA president Adam Hansen has warned that riders could strike in 2027 if serious safety failures continue, saying he would support such action. He pointed to the death of Finlay Tarling at the Volta a Portugal as evidence that race security is inadequate and called for minimum safety standards for organisers.",
+      "link": "https://cyclinguptodate.com/cycling/i-would-support-it-adam-hansen-backs-rider-strike-if-cycling-safety-failures-continue-in-2027",
+      "source": "CyclingUpToDate",
+      "published_at": "2026-12-23T20:03:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "paris-roubaix-date-change-confirmed",
+      "headline": "Paris-Roubaix must move after French election lands on race day",
+      "summary": "France's first-round presidential vote has been brought forward to Sunday 11 April 2027, the day Paris-Roubaix was due to be held, forcing organiser ASO to find a new date. ASO says no decision has been made yet, with a Saturday 10 April slot among the options, while Amstel Gold Race director Tom Dumoulin has said he opposes any last-minute calendar swap.",
+      "link": "https://www.domestiquecycling.com/en/news/we-wont-have-the-answer-today-paris-roubaix-set-for-date-change-after-french-election-clash-confirmed/",
+      "source": "Domestique",
+      "published_at": "2026-12-23T16:05:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "nieuwenhuis-wins-loenhout",
+      "headline": "Nieuwenhuis drops Nys to win in Loenhout",
+      "summary": "Joris Nieuwenhuis went clear early and held off Jente Michels by nine seconds to win the Azencross in Loenhout, with Gerben Kuypers third and Thibau Nys fading to fifth after slipping on a climb. Kuypers's third place moves him to within 11 seconds of X2O Trofee leader Michael Vanthourenhout, who was sixth. Nieuwenhuis said the win completes a comeback from a spell in which he had doubted his career.",
+      "link": "https://cyclingflash.com/news/resurgent-joris-nieuwenhuis-cracks-thibau-nys-to-win-in-loenhout",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-23T14:59:00Z",
+      "spoiler": true,
+      "race_name": "Azencross Loenhout"
+    },
+    {
+      "id": "visma-tour-roster-2027",
+      "headline": "Lease a Bike's 2027 Tour de France squad takes shape",
+      "summary": "Lease a Bike have reportedly already settled on most of their 2027 Tour team, with Jonas Vingegaard leading and Wout van Aert, Matthew Brennan, Sepp Kuss, Davide Piganzoli, Louis Barré, Christophe Laporte and Victor Campenaerts named. Laporte said he was grateful for another chance to ride the Tour in support of Vingegaard and Van Aert.",
+      "link": "https://cyclinguptodate.com/cycling/vingegaard-van-aert-brennan-visma-have-already-decided-on-their-2027-tour-de-france-roster",
+      "source": "CyclingUpToDate",
+      "published_at": "2026-12-23T14:14:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "freire-release-rejected",
+      "headline": "Judge keeps Óscar Freire in custody over Christmas",
+      "summary": "A Spanish judge has turned down three-time world champion Óscar Freire's request to be released under electronic monitoring while he faces allegations of assaulting his estranged wife and her partner. Freire denies the charges and says he feared for his life; the case moves forward under jury procedure, with the parties due back in court on 13 January.",
+      "link": "https://www.domestiquecycling.com/en/news/judge-rejects-oscar-freires-bid-for-release-after-three-time-world-champion-denies-assault-allegations/",
+      "source": "Domestique",
+      "published_at": "2026-12-23T13:50:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "brand-beats-casasola-loenhout",
+      "headline": "Lucinda Brand outsprints Casasola in Loenhout",
+      "summary": "Lucinda Brand and Sara Casasola came back together on the final lap in Loenhout before Brand won the sprint, with Marie Schreiber third and Manon Bakker fourth over half a minute down. Casasola admitted she had wasted energy earlier in the race, while Brand said beating the in-form Italian felt good.",
+      "link": "https://cyclingflash.com/news/lucinda-brand-beats-sara-casasola-in-thrilling-loenhout-battle",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-23T13:33:00Z",
+      "spoiler": true,
+      "race_name": "Azencross Loenhout"
+    },
+    {
+      "id": "van-aert-wins-flandrien",
+      "headline": "Van Aert edges Evenepoel for the Flandrien trophy",
+      "summary": "Wout van Aert won the Flandrien award, voted for by Belgian riders, by just 19 points from Remco Evenepoel, with Tim Merlier third. It reverses the order of the Kristallen Fiets a week earlier, which Evenepoel won.",
+      "link": "https://www.domestiquecycling.com/en/news/wout-van-aert-ends-remco-evenepoels-winning-streak-at-belgian-cycling-awards/",
+      "source": "Domestique",
+      "published_at": "2026-12-23T09:10:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "ineos-sign-schachmann-sutterlin",
+      "headline": "Netcompany-Ineos sign Schachmann and Sütterlin",
+      "summary": "Netcompany-Ineos have completed their 2027 roster with German riders Maximilian Schachmann, arriving from Soudal Quick-Step, and Jasha Sütterlin, from Jayco AlUla, both on one-year contracts. The team says it values their experience and racing instincts.",
+      "link": "https://www.domestiquecycling.com/en/news/two-guys-who-really-know-how-to-race-netcompany-ineos-confirm-schachmann-and-sutterlin-arrival/",
+      "source": "Domestique",
+      "published_at": "2026-12-23T08:51:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "almeida-del-toro-swap",
+      "headline": "Almeida explains how he and Del Toro swapped Grand Tour plans",
+      "summary": "João Almeida says he and Isaac del Toro privately agreed to switch programmes and persuaded UAE to go along with it, so that Del Toro could ride the Tour de France with Tadej Pogačar. Almeida admits he would have liked to go back to the Giro, but the announced plan stands: he rides the 2027 Tour alongside Pogačar while Del Toro leads at the Giro.",
+      "link": "https://www.domestiquecycling.com/en/news/joao-almeida-reveals-how-he-and-isaac-del-toro-talked-uae-into-swapping-their-grand-tour-plans/",
+      "source": "Domestique",
+      "published_at": "2026-12-23T08:00:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
     {
       "id": "seixas-transfer-rumours-deepen",
       "headline": "Seixas rumours deepen: Decathlon unhappy, Del Toro's future questioned",
@@ -13,12 +103,12 @@
       "race_name": null
     },
     {
-      "id": "van-moorsel-leaves-amstel",
-      "headline": "Leontien van Moorsel steps down as women's Amstel Gold Race director",
-      "summary": "After nine editions in charge, four-time Olympic champion Leontien van Moorsel is leaving her role as director of the women's Amstel Gold Race, which she helped bring back to the calendar. The 2002 winner of the race says it is the right moment to move on and passed on her best wishes to Flanders Classics and Tom Dumoulin.",
-      "link": "https://cyclingflash.com/news/leontien-van-moorsel-steps-down-as-amstel-gold-race-director",
-      "source": "CyclingFlash",
-      "published_at": "2026-12-22T15:45:00Z",
+      "id": "welsford-leaves-ineos",
+      "headline": "Sam Welsford leaves Ineos for Jayco to chase stage wins",
+      "summary": "Sprinter Sam Welsford is moving from Netcompany-Ineos to Jayco AlUla because the British team's focus on Tour de France GC left little room for his own ambitions. He wants a team built around winning Grand Tour sprint stages.",
+      "link": "https://cyclinguptodate.com/cycling/it-doesnt-really-work-with-what-i-want-to-do-in-my-career-sam-welsford-leaves-ineos-tour-de-france-gc-project-to-chase-stage-wins-of-his-own",
+      "source": "CyclingUpToDate",
+      "published_at": "2026-12-22T16:57:00Z",
       "spoiler": false,
       "race_name": null
     },
@@ -53,9 +143,9 @@
       "race_name": null
     },
     {
-      "id": "pogacar-coll-de-rates-police-report",
-      "headline": "Police report says Pogačar ignored warnings on Coll de Rates",
-      "summary": "A Guardia Civil report says Tadej Pogačar was formally reported for riding in a lane meant for motor traffic during his Coll de Rates record attempt and for not moving when officers told him to, while UAE boss Joxean Matxin was cited for speeding and passing riders too closely. Pogačar still lowered his own Strava record on the climb, and a joking social post has fuelled speculation of a fine of around €700. The episode has added to local friction over pro teams training on the Costa Blanca.",
+      "id": "pogacar-coll-de-rates-complaint",
+      "headline": "Pogačar formally reported by police after Coll de Rates record ride",
+      "summary": "Spanish police filed a formal complaint against Tadej Pogačar for riding in a lane reserved for motor traffic and not moving when officers told him to during his Coll de Rates record attempt, while UAE boss Joxean Matxin was cited for speeding and passing riders too closely. The fine has not been confirmed, though a joking Strava title and a comment from his fiancée have fuelled talk of around €700. The episode has added to friction over pro teams training on the Costa Blanca.",
       "link": "https://www.domestiquecycling.com/en/news/tadej-pogacar-reportedly-ignored-police-warning-during-coll-de-rates-record-attempt/",
       "source": "Domestique",
       "published_at": "2026-12-22T10:05:00Z",
@@ -73,22 +163,192 @@
       "race_name": null
     },
     {
-      "id": "van-aert-adds-namur",
-      "headline": "Van Aert adds Namur World Cup to his cyclocross programme",
-      "summary": "Encouraged by podiums in Antwerp and Koksijde, Wout van Aert has added the Namur World Cup on 27 December, taking his winter schedule to ten races. The extra points could help him reach the World Cup top eight and a front-row start at the home World Championships, and Mathieu van der Poel will not be on the start line in Namur.",
-      "link": "https://www.domestiquecycling.com/en/news/wout-van-aert-expands-cyclocross-schedule-after-promising-opening-weekend/",
-      "source": "Domestique",
-      "published_at": "2026-12-21T11:50:00Z",
+      "id": "superprestige-heusden-zolder-preview",
+      "headline": "Christmas Day Superprestige in Heusden-Zolder hit by withdrawals",
+      "summary": "The move of the Heusden-Zolder Superprestige to 25 December has prompted a number of riders to skip it, though Puck Pieterse, Marie Schreiber and Tim Merlier are on the start lists.",
+      "link": "https://www.idlprocycling.com/cyclo-cross/2026-superprestige-cyclocross-preview-women-take-christmas-day-seriously-men-dont",
+      "source": "IDL Pro Cycling",
+      "published_at": "2026-12-23T20:40:00Z",
       "spoiler": false,
       "race_name": null
     },
     {
-      "id": "paris-roubaix-date-change",
-      "headline": "Paris-Roubaix may move because of French election clash",
-      "summary": "The 2027 Paris-Roubaix could be forced to change date because it clashes with the French presidential election, and one option under discussion is to swap places with the Amstel Gold Race. Organisers have not yet confirmed a new date.",
-      "link": "https://www.domestiquecycling.com/en/news/paris-roubaix-faces-possible-date-change-as-french-election-threatens-spring-classics-calendar/",
+      "id": "gaviria-2027-bounce-back",
+      "headline": "Gaviria targets a Grand Tour stage after winless season",
+      "summary": "Fernando Gaviria wants to bounce back in 2027 with Caja Rural-Seguros RGA after a first season without a win, hoping to earn a Grand Tour start and take a stage.",
+      "link": "https://cyclinguptodate.com/cycling/if-we-analyze-by-victories-it-was-bad-fernando-gaviria-targets-2027-bounce-back-and-grand-tour-win",
+      "source": "CyclingUpToDate",
+      "published_at": "2026-12-23T18:35:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "merlier-cx-return",
+      "headline": "Merlier admits his cyclocross form isn't Worlds-worthy",
+      "summary": "Tim Merlier finished 20th in Loenhout on his first cyclocross race in two years after a blocked start and a bike change, and conceded that level won't earn him a World Championships place.",
+      "link": "https://cyclingflash.com/news/tim-merlier-after-return-todays-form-wont-earn-me-a-worlds-spot",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-23T16:31:00Z",
+      "spoiler": true,
+      "race_name": "Azencross Loenhout"
+    },
+    {
+      "id": "van-aert-everybody-beatable",
+      "headline": "Van Aert insists Pogačar can be beaten and plans Gravel Worlds",
+      "summary": "Wout van Aert believes Lease a Bike can still beat Tadej Pogačar at the 2027 Tour, where he will support Jonas Vingegaard and Matthew Brennan, and he plans to ride the Gravel World Championships in August.",
+      "link": "https://www.domestiquecycling.com/en/news/everybody-is-beatable-van-aert-on-pogacar-the-tour-and-tackling-the-gravel-worlds/",
       "source": "Domestique",
-      "published_at": "2026-12-21T07:50:00Z",
+      "published_at": "2026-12-23T15:45:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "sam-brand-diabetes",
+      "headline": "Meet Sam Brand, the Manx pro racing with type 1 diabetes",
+      "summary": "Cycling Weekly profiles Isle of Man rider Sam Brand of Team Novo, a pro squad made up entirely of riders with type 1 diabetes.",
+      "link": "https://www.cyclingweekly.com/racing/meet-the-manx-rider-who-races-with-diabetes",
+      "source": "Cycling Weekly",
+      "published_at": "2026-12-23T14:59:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "omrzel-giro-leader",
+      "headline": "Jakob Omrzel to lead Bahrain-Victorious at the Giro",
+      "summary": "Twenty-year-old Slovenian Jakob Omrzel will be Bahrain-Victorious's leader for the 2027 Giro d'Italia, which starts with a stage through Slovenia.",
+      "link": "https://cyclinguptodate.com/cycling/a-new-gc-contender-for-the-giro-ditalia-has-been-revealed-slovenian-youngster-looks-to-follow-up-on-vuelta-success",
+      "source": "CyclingUpToDate",
+      "published_at": "2026-12-23T14:40:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "milan-on-merlier-sprint",
+      "headline": "Milan sees a way to counter Merlier's sprint timing",
+      "summary": "Jonathan Milan admires Tim Merlier's timing but thinks Lidl-Trek can beat it by keeping the pace high to the line so the bunch never slows.",
+      "link": "https://cyclingflash.com/news/jonathan-milan-admires-tim-merliers-timing-but-sees-a-way-to-counter",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-23T13:15:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "climbing-performances-2026",
+      "headline": "The standout climbing performances of 2026",
+      "summary": "Domestique ranks the ten most remarkable climbing rides of the season, from Tadej Pogačar to Paul Seixas.",
+      "link": "https://www.domestiquecycling.com/en/features/from-pogacar-to-seixas-the-10-most-extraordinary-climbing-performances-of-2026/",
+      "source": "Domestique",
+      "published_at": "2026-12-23T12:55:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "bjerg-tour-omission",
+      "headline": "Bjerg left out of UAE's 2027 Tour team",
+      "summary": "Mikkel Bjerg says missing out on UAE's Tour squad is hard to accept, and in the last year of his contract he aims to impress in the spring.",
+      "link": "https://cyclinguptodate.com/cycling/its-hard-for-me-not-to-be-able-to-take-part-tadej-pogacars-trusted-domestique-opens-up-on-2027-tour-de-france-omission",
+      "source": "CyclingUpToDate",
+      "published_at": "2026-12-23T12:26:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "van-hooydonck-tour-double",
+      "headline": "Van Hooydonck wants Lease a Bike to win both Tours",
+      "summary": "New sporting director Nathan Van Hooydonck says Lease a Bike is the one team capable of winning both the men's and women's Tour de France in 2027.",
+      "link": "https://www.domestiquecycling.com/en/news/the-only-team-that-is-able-to-win-both-van-hooydonck-targets-mens-and-womens-tour-double-for-lease-a-bike/",
+      "source": "Domestique",
+      "published_at": "2026-12-23T11:30:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "alvarado-form-returns",
+      "headline": "Alvarado says her form is finally back",
+      "summary": "Dutch champion Ceylin Alvarado says she is back to her best after an illness- and injury-hit start to the cyclocross season.",
+      "link": "https://cyclingflash.com/news/ceylin-alvarado-finds-her-form-again-it-took-a-while",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-23T11:10:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "bakker-rejects-tarteletto",
+      "headline": "Manon Bakker turns down Tarteletto-Isorex offer",
+      "summary": "Still without a team, Manon Bakker rejected a short-term Tarteletto-Isorex deal because it lacked a full professional salary and she relies on prize money.",
+      "link": "https://cyclingflash.com/news/teamless-manon-bakker-turns-down-tarteletto-isorex-offer-but-she-has-a-good-reason-for-that",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-23T10:24:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "wiebes-win-rate-2026",
+      "headline": "Wiebes won on more than half her race days in 2026",
+      "summary": "Lorena Wiebes took 24 victories in 2026, winning on 22 of her 42 race days, ahead of Demi Vollering and Marlen Reusser in the season's win tally.",
+      "link": "https://cyclingflash.com/news/lorena-wiebes-won-on-more-than-half-of-her-race-days-in-2026",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-23T10:00:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "van-aert-life-after-cycling",
+      "headline": "Van Aert starts thinking about life after racing",
+      "summary": "Wout van Aert says he has begun considering his post-career future and doesn't necessarily see himself staying in the sport.",
+      "link": "https://cyclingflash.com/news/wout-van-aert-on-life-after-cycling-not-necessarily-in-racing",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-23T08:32:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "pogacar-nutritionist",
+      "headline": "Pogačar's nutritionist on cycling's diet revolution",
+      "summary": "Tadej Pogačar's nutritionist explains how the peloton has moved away from chasing extreme thinness towards fuelling far more heavily.",
+      "link": "https://cyclinguptodate.com/cycling/we-are-no-longer-aiming-for-extreme-thinness-from-marshmallows-to-hamburgers-tadej-pogacars-nutritionist-reveals-cyclings-nutritional-revolution",
+      "source": "CyclingUpToDate",
+      "published_at": "2026-12-23T08:25:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "transfer-market-2028-winter",
+      "headline": "The 2028 transfer market is already moving",
+      "summary": "Teams and agents are using December training camps to negotiate 2028 contracts, as deals are struck ever earlier.",
+      "link": "https://cyclingflash.com/news/winter-is-becoming-crucial-to-cyclings-2028-transfer-market",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-23T08:00:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "tour-nighttime-testing",
+      "headline": "Why the Tour carries out nighttime anti-doping tests",
+      "summary": "Anti-doping officials explain why testing riders at night during the Tour de France is used only in exceptional cases.",
+      "link": "https://www.domestiquecycling.com/en/news/it-has-to-remain-exceptional-the-thinking-behind-nighttime-testing-at-the-tour-de-france/",
+      "source": "Domestique",
+      "published_at": "2026-12-23T07:30:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "vdp-2026-moments",
+      "headline": "Van der Poel's memorable 2026 moments",
+      "summary": "CyclingFlash looks back at Mathieu van der Poel's standout rides of a season in which he didn't win a Monument.",
+      "link": "https://cyclingflash.com/news/mathieu-van-der-poels-unforgettable-2026-moments-beyond-the-monuments",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-23T05:25:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "pogacar-rivals-2027",
+      "headline": "How Pogačar's main rivals hope to beat him in 2027",
+      "summary": "A look at how Vingegaard, Van der Poel, Evenepoel and Seixas plan to take on Tadej Pogačar next season.",
+      "link": "https://cyclinguptodate.com/cycling/tadej-pogacars-latest-ride-proves-hes-back-to-his-best-how-his-four-biggest-rivals-plan-to-beat-him-in-2027",
+      "source": "CyclingUpToDate",
+      "published_at": "2026-12-23T05:00:00Z",
       "spoiler": false,
       "race_name": null
     },
@@ -139,6 +399,16 @@
       "link": "https://www.domestiquecycling.com/en/news/i-have-to-be-patient-why-mathias-vacek-is-biding-his-time-behind-mads-pedersen/",
       "source": "Domestique",
       "published_at": "2026-12-22T16:00:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "van-moorsel-leaves-amstel",
+      "headline": "Leontien van Moorsel steps down as women's Amstel Gold Race director",
+      "summary": "After nine editions in charge, four-time Olympic champion Leontien van Moorsel is leaving her role as director of the women's Amstel Gold Race, which she helped bring back to the calendar. The 2002 winner of the race says it is the right moment to move on and passed on her best wishes to Flanders Classics and Tom Dumoulin.",
+      "link": "https://cyclingflash.com/news/leontien-van-moorsel-steps-down-as-amstel-gold-race-director",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-22T15:45:00Z",
       "spoiler": false,
       "race_name": null
     },
@@ -219,156 +489,6 @@
       "link": "https://www.domestiquecycling.com/en/news/volta-a-catalunya-brings-the-mountains-forward-as-historic-climb-from-indurains-breakthrough-returns/",
       "source": "Domestique",
       "published_at": "2026-12-22T08:30:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "van-aert-on-evenepoel-sanremo",
-      "headline": "Van Aert expects a more open Milan-Sanremo",
-      "summary": "Wout van Aert says a Milan-Sanremo without Tadej Pogačar should be more open and points to where Remco Evenepoel could be most dangerous.",
-      "link": "https://www.domestiquecycling.com/en/news/a-more-open-race-again-van-aert-on-milan-sanremo-without-pogacar/",
-      "source": "Domestique",
-      "published_at": "2026-12-22T07:30:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "vdp-cyclocross-dominance",
-      "headline": "Is Van der Poel cyclocross's most dominant athlete ever?",
-      "summary": "An analysis weighs Mathieu van der Poel's eight world titles and almost three years unbeaten in cyclocross against other dominant runs in sport.",
-      "link": "https://cyclinguptodate.com/cyclocross/eight-world-titles-and-almost-three-years-unbeaten-is-mathieu-van-der-poel-in-cyclocross-the-most-dominant-cyclist-of-all-time-in-any-discipline",
-      "source": "CyclingUpToDate",
-      "published_at": "2026-12-22T05:00:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "niermann-lidl-trek-not-visma",
-      "headline": "Niermann: Lidl-Trek is not a Visma copy",
-      "summary": "Lidl-Trek's Grischa Niermann insists he is not trying to turn the team into a second Visma | Lease a Bike.",
-      "link": "https://cyclingflash.com/news/grischa-niermann-lidl-trek-is-not-visma-lease-a-bike-20",
-      "source": "CyclingFlash",
-      "published_at": "2026-12-22T04:00:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "tour-of-oman-2027",
-      "headline": "Tour of Oman confirms 2027 edition",
-      "summary": "The Tour of Oman is going ahead in 2027 despite uncertainty around racing in the Gulf, with a finish on Green Mountain.",
-      "link": "https://www.domestiquecycling.com/en/news/tour-of-oman-pushes-on-despite-gulf-uncertainty-as-2027-route-ends-on-brutal-green-mountain/",
-      "source": "Domestique",
-      "published_at": "2026-12-21T17:05:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "vermaerke-uae-seixas",
-      "headline": "Vermaerke on what UAE would want from Seixas",
-      "summary": "Kevin Vermaerke says UAE values good characters over pure talent when discussing a possible move for Paul Seixas.",
-      "link": "https://www.domestiquecycling.com/en/news/we-want-good-people-on-the-team-before-good-riders-vermaerke-on-uaes-stacked-roster-and-the-seixas-question/",
-      "source": "Domestique",
-      "published_at": "2026-12-21T16:00:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "brand-not-panicking",
-      "headline": "Brand not panicking about Casasola's rise",
-      "summary": "Before Hofstade, Lucinda Brand said she saw no reason to panic despite being beaten repeatedly by Sara Casasola.",
-      "link": "https://cyclingflash.com/news/lucinda-brand-does-not-fear-a-changing-of-the-guard-i-don-t-think-i-need-to-panic-now",
-      "source": "CyclingFlash",
-      "published_at": "2026-12-21T14:50:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "worldtour-kits-2027",
-      "headline": "2027 WorldTour kits round-up: XDS Astana keeps its design",
-      "summary": "Team kits for 2027 continue to be unveiled, with XDS Astana carrying its 2026 design into next season and TotalEnergies-FDJ returning to white.",
-      "link": "https://www.domestiquecycling.com/en/features/2027-worldtour-kits-unveiled-nsn-first-team-to-reveal-new-look/",
-      "source": "Domestique",
-      "published_at": "2026-12-21T14:35:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "tirreno-2027-route",
-      "headline": "Tirreno-Adriatico 2027: no summits but plenty of climbing",
-      "summary": "The 2027 Tirreno-Adriatico skips the high mountains but packs over 15,000 metres of climbing, with a San Marino visit and a gravel finale.",
-      "link": "https://www.domestiquecycling.com/en/news/2027-tirreno-adriatico-no-high-mountains-but-15-250-metres-of-climbing-packed-into-five-days/",
-      "source": "Domestique",
-      "published_at": "2026-12-21T14:00:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "glasenberg-business-model",
-      "headline": "Pinarello-Q36.5 owner questions cycling's economics",
-      "summary": "Pinarello-Q36.5 owner Ivan Glasenberg challenges a business model in which he says hardly anyone makes money.",
-      "link": "https://www.domestiquecycling.com/en/news/who-actually-makes-money-in-this-world-pinarello-q36-5-owner-glasenberg-questions-cyclings-business-model/",
-      "source": "Domestique",
-      "published_at": "2026-12-21T11:30:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "van-aert-start-position-analysis",
-      "headline": "Did start position cost Van Aert against Van der Poel?",
-      "summary": "Lap-time analysis suggests Wout van Aert's back-row starts in Antwerp and Koksijde lost him ground early on Van der Poel.",
-      "link": "https://cyclingflash.com/news/did-wout-van-aerts-start-position-explain-his-gap-to-van-der-poel",
-      "source": "CyclingFlash",
-      "published_at": "2026-12-21T11:28:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "vdp-cyclocross-text-message",
-      "headline": "Van der Poel told his team of cyclocross plans with one text",
-      "summary": "Mathieu van der Poel informed his team managers of his winter cyclocross return with a single text message about ten days before it began.",
-      "link": "https://www.domestiquecycling.com/en/news/mathieu-van-der-poel-surprised-his-own-team-with-a-single-message-about-his-cyclocross-return/",
-      "source": "Domestique",
-      "published_at": "2026-12-21T10:50:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "commonwealth-games-2030-cycling",
-      "headline": "Cycling unlikely to feature at 2030 Commonwealth Games",
-      "summary": "A federation source says cycling's inclusion at the 2030 Commonwealth Games is highly unlikely, with the final programme due in 2027.",
-      "link": "https://www.cyclingweekly.com/racing/cycling-highly-unlikely-to-feature-in-commonwealth-games-2030",
-      "source": "Cycling Weekly",
-      "published_at": "2026-12-21T10:38:18Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "pogacar-agent-cyclocross",
-      "headline": "Pogačar's agent expects him to try pro cyclocross",
-      "summary": "Tadej Pogačar's agent believes the Slovenian will race professional cyclocross at some point.",
-      "link": "https://www.domestiquecycling.com/en/news/tadej-pogacars-agent-convinced-he-will-try-his-hand-at-professional-cyclocross/",
-      "source": "Domestique",
-      "published_at": "2026-12-21T09:15:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "abrahamsen-flanders-goal",
-      "headline": "Abrahamsen sets sights on Tour of Flanders",
-      "summary": "Jonas Abrahamsen says winning the Tour of Flanders, as Alexander Kristoff once did, is his big goal and he will go all-in on the Classics.",
-      "link": "https://www.domestiquecycling.com/en/features/this-year-i-will-go-100-jonas-abrahamsen-on-the-classics-and-a-tour-that-suits-him/",
-      "source": "Domestique",
-      "published_at": "2026-12-21T08:05:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "pogacar-del-toro-apart-2027",
-      "headline": "Pogačar and Del Toro to race apart more in 2027",
-      "summary": "Tadej Pogačar says he will miss Isaac del Toro as the UAE teammates follow largely separate programmes next season.",
-      "link": "https://www.domestiquecycling.com/en/features/i-will-definitely-miss-him-pogacar-and-del-toro-take-cyclings-biggest-bromance-long-distance-in-2027/",
-      "source": "Domestique",
-      "published_at": "2026-12-21T07:45:00Z",
       "spoiler": false,
       "race_name": null
     }
