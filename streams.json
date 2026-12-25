@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T06:38:22Z",
+  "generated_at": "2026-12-25T06:55:00Z",
   "races": [
     {
       "id": "cx-heusden-zolder-men",
@@ -73,7 +73,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2026-12-25T14:00:00Z",
           "web_url": "https://www.tntsports.co.uk/",
           "app_url": null
         },
@@ -202,7 +202,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2026-12-26T14:00:00Z",
           "web_url": "https://www.tntsports.co.uk/",
           "app_url": null
         },
@@ -331,7 +331,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2026-12-27T14:00:00Z",
           "web_url": "https://www.tntsports.co.uk/",
           "app_url": null
         },
@@ -434,7 +434,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2026-12-29T14:00:00Z",
           "web_url": "https://www.tntsports.co.uk/",
           "app_url": null
         }
@@ -511,8 +511,71 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2026-12-30T19:00:00Z",
           "web_url": "https://www.tntsports.co.uk/",
+          "app_url": null
+        }
+      ]
+    },
+    {
+      "id": "cx-baal-men",
+      "name": "X2O Badkamers Trofee Baal - GP Sven Nys",
+      "stage": null,
+      "category": "men",
+      "start_at": "2027-01-01T14:00:00Z",
+      "finish_at": "2027-01-01T15:00:00Z",
+      "status": "scheduled",
+      "streams": [
+        {
+          "id": "vrt-max",
+          "broadcaster": "VRT MAX (VRT 1 / Sporza)",
+          "country": "BE",
+          "languages": [
+            "nl"
+          ],
+          "cost": "free",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.vrt.be/vrtmax/",
+          "app_url": null
+        },
+        {
+          "id": "hbo-max-nl",
+          "broadcaster": "HBO Max",
+          "country": "NL",
+          "languages": [
+            "nl"
+          ],
+          "cost": "subscription",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.hbomax.com/",
+          "app_url": null
+        },
+        {
+          "id": "tnt-sports",
+          "broadcaster": "TNT Sports",
+          "country": "GB",
+          "languages": [
+            "en"
+          ],
+          "cost": "subscription",
+          "account_required": true,
+          "coverage_start_at": "2027-01-01T14:00:00Z",
+          "web_url": "https://www.tntsports.co.uk/",
+          "app_url": null
+        },
+        {
+          "id": "flobikes",
+          "broadcaster": "FloBikes",
+          "country": "US",
+          "languages": [
+            "en"
+          ],
+          "cost": "subscription",
+          "account_required": true,
+          "coverage_start_at": "2027-01-01T12:40:00Z",
+          "web_url": "https://www.flobikes.com/",
           "app_url": null
         }
       ]
