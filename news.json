@@ -1,7 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T07:55:35Z",
+  "generated_at": "2026-12-28T07:45:21Z",
   "items": [
+    {
+      "id": "van-aert-wins-namur",
+      "headline": "Van Aert ends near two-year cyclocross drought with Namur World Cup win",
+      "summary": "With Van der Poel absent, Wout van Aert won the Namur World Cup for his first cyclocross victory since early 2025, pulling clear on the final lap. He survived a slip that tweaked his ankle and a damaged shoe, while Tibor Del Grosso took second and Emiel Verstrynge third. Van Aert said the huge crowd practically carried him up the climbs in the closing laps.",
+      "link": "https://www.domestiquecycling.com/en/news/wout-van-aert-takes-first-cyclocross-win-in-almost-two-years-at-namur-world-cup/",
+      "source": "Domestique",
+      "published_at": "2026-12-27T15:08:00Z",
+      "spoiler": true,
+      "race_name": "Namur Cyclo-cross World Cup"
+    },
+    {
+      "id": "brand-wins-namur",
+      "headline": "Lucinda Brand fights back to win in Namur for a sixth time",
+      "summary": "Lucinda Brand recovered from an early slip in the mud to overhaul Sara Casasola and win the women's Namur World Cup, ending the Italian's run of World Cup wins. Casasola finished second after sliding off course on an off-camber, with Puck Pieterse third. Casasola still leads the World Cup standings comfortably.",
+      "link": "https://cyclingflash.com/news/lucinda-brand-beats-sara-casasola-to-win-namur-world-cup",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-27T13:31:00Z",
+      "spoiler": true,
+      "race_name": "Namur Cyclo-cross World Cup"
+    },
+    {
+      "id": "colnago-dies",
+      "headline": "Ernesto Colnago dies aged 94",
+      "summary": "Legendary Italian framebuilder Ernesto Colnago has died at 94, the day after Christmas. He founded his company in 1954, built the bike for Eddy Merckx's 1972 Hour Record and pioneered carbon frames, and his bikes are still raced by Tadej Pogačar today. Pogačar and Vincenzo Nibali were among those paying tribute.",
+      "link": "https://www.domestiquecycling.com/en/news/to-build-a-bike-is-to-create-ernesto-colnago-the-framebuilder-who-changed-cycling-dies-aged-94/",
+      "source": "Domestique",
+      "published_at": "2026-12-27T09:30:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
     {
       "id": "rabobank-returns-vos",
       "headline": "Rabobank returns as title sponsor of Marianne Vos's team for 2027",
@@ -53,14 +83,204 @@
       "race_name": "Gavere Cyclocross World Cup"
     },
     {
-      "id": "heusden-zolder-van-alphen",
-      "headline": "Van Alphen wins Heusden-Zolder Christmas Cross after Pieterse puncture",
-      "summary": "Aniek van Alphen took the Superprestige round at Heusden-Zolder on Christmas Day after leader Puck Pieterse punctured in the second half. Pieterse finished seven seconds back in second with Blanka Vas third, and Van Alphen moves into the series lead.",
-      "link": "https://cyclingflash.com/news/aniek-van-alphen-beats-puck-pieterse-in-christmas-cross-after-heusden-zolder-puncture",
-      "source": "CyclingFlash",
-      "published_at": "2026-12-25T14:03:00Z",
+      "id": "season-defining-moments-2026",
+      "headline": "The defining moments of the 2026 season",
+      "summary": "CyclingUpToDate picks out seven moments that shaped the 2026 road season, from the spring Monuments to the autumn.",
+      "link": "https://cyclinguptodate.com/cycling/the-seven-defining-moments-of-the-2026-cycling-season-from-tadej-pogacars-milano-sanremo-triumph-to-paul-seixas-il-lombardia-victory",
+      "source": "CyclingUpToDate",
+      "published_at": "2026-12-28T05:00:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "uae-pune-grand-tour",
+      "headline": "UAE Team Emirates to race the Pune Grand Tour in India",
+      "summary": "The top-ranked team will send Marc Soler, Kevin Vermaerke and Ivo Oliveira plus three young riders to the upgraded Indian stage race in January.",
+      "link": "https://cyclinguptodate.com/cycling/the-fourth-grand-tour-grows-in-size-uae-team-emirates-head-to-india-with-soler-vermaerke-and-ivo-oliveira",
+      "source": "CyclingUpToDate",
+      "published_at": "2026-12-27T22:41:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "nys-del-grosso-namur-reactions",
+      "headline": "Nys rues missed chance as Del Grosso takes second in Namur on tired legs",
+      "summary": "Thibau Nys blamed his own crash for a sixth place he called a missed opportunity, while runner-up Tibor Del Grosso described the Gavere-Namur double as his toughest weekend ever.",
+      "link": "https://www.domestiquecycling.com/en/news/i-only-have-myself-to-blame-thibau-nys-rues-missed-chance-as-del-grosso-takes-second-on-bad-legs-in-namur/",
+      "source": "Domestique",
+      "published_at": "2026-12-27T17:00:00Z",
       "spoiler": true,
-      "race_name": "Superprestige Heusden-Zolder"
+      "race_name": "Namur Cyclo-cross World Cup"
+    },
+    {
+      "id": "world-cup-standings-del-grosso",
+      "headline": "Del Grosso closes to six points of Vanthourenhout in World Cup standings",
+      "summary": "After Gavere and Namur, Tibor Del Grosso sits just six points behind leader Michael Vanthourenhout with five men's rounds left, starting in Besançon.",
+      "link": "https://cyclingflash.com/news/tibor-del-grosso-closes-to-six-points-behind-michael-vanthourenhout",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-27T16:51:00Z",
+      "spoiler": true,
+      "race_name": "Cyclo-cross World Cup"
+    },
+    {
+      "id": "verstrynge-namur-crashes",
+      "headline": "Verstrynge goes from leading in Namur to crashing twice",
+      "summary": "Emiel Verstrynge opened a gap on the long climb in Namur but two crashes and one bad lap undid his bid for the win.",
+      "link": "https://cyclinguptodate.com/cyclocross/i-had-one-lap-where-i-struggled-too-much-emiel-verstrynge-went-from-leading-in-namur-to-crashing-twice",
+      "source": "CyclingUpToDate",
+      "published_at": "2026-12-27T16:05:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "best-transfers-2026",
+      "headline": "The ten best transfers of 2026",
+      "summary": "Domestique ranks the year's most significant rider moves, with Remco Evenepoel's switch at the top of the list.",
+      "link": "https://www.domestiquecycling.com/en/features/the-ten-best-transfers-of-2026/",
+      "source": "Domestique",
+      "published_at": "2026-12-27T14:10:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "van-aert-tips-nys-namur",
+      "headline": "Van Aert tips Nys for Namur after puncturing on the way to the race",
+      "summary": "Before the Namur World Cup, Van Aert played down his own chances, naming Thibau Nys as favourite and saying a podium would satisfy him.",
+      "link": "https://www.domestiquecycling.com/en/news/van-aert-names-nys-as-namur-favourite-after-puncture-on-ride-to-the-race/",
+      "source": "Domestique",
+      "published_at": "2026-12-27T13:20:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "evenepoel-roubaix-debut",
+      "headline": "Evenepoel says he will not wait much longer to ride Paris-Roubaix",
+      "summary": "Remco Evenepoel admits Paris-Roubaix is on his mind and, conscious that his career is finite, says his debut there will come soon though not in 2027.",
+      "link": "https://www.domestiquecycling.com/en/news/my-career-wont-last-another-20-years-evenepoel-wont-wait-much-longer-for-roubaix-debut/",
+      "source": "Domestique",
+      "published_at": "2026-12-27T12:30:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "namur-record-crowd",
+      "headline": "Namur World Cup set for a record crowd",
+      "summary": "More than 15,000 tickets were sold in advance for the Namur round despite Van der Poel's absence, according to organisers Golazo.",
+      "link": "https://cyclingflash.com/news/namur-world-cup-heads-for-record-crowd-with-15350-tickets-sold",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-27T12:23:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "vanthourenhout-kuypers-extend",
+      "headline": "Vanthourenhout and Kuypers extend with Pauwels Sauzen",
+      "summary": "Michael Vanthourenhout has signed on until 2029 and Gerben Kuypers until at least 2030, keeping the cyclocross team's two leaders together as it becomes Skylux-Altez Industriebouw.",
+      "link": "https://cyclingflash.com/news/michael-vanthourenhout-and-gerben-kuypers-extend-pauwels-sauzen-deals",
+      "source": "CyclingFlash",
+      "published_at": "2026-12-27T11:56:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "seixas-fame",
+      "headline": "Paul Seixas on fame and the weight of the Tour",
+      "summary": "The young Frenchman talks about how his Tour de France breakthrough brought new attention and why he never felt completely carefree.",
+      "link": "https://www.domestiquecycling.com/en/news/i-was-never-completely-carefree-paul-seixas-on-the-impact-of-fame-and-the-tour-de-france/",
+      "source": "Domestique",
+      "published_at": "2026-12-27T11:55:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "gavere-namur-double-criticised",
+      "headline": "Riders and teams criticise the Gavere-Namur back-to-back",
+      "summary": "Sven Nys and Tibor Del Grosso were among those calling the two brutal World Cup rounds on consecutive days the toughest combination on the calendar.",
+      "link": "https://www.idlprocycling.com/cyclo-cross/toughest-motocross-weekend-ever-with-gavere-and-namur-motocross-community-unhappy-with-current-race-weekend",
+      "source": "IDL Pro Cycling",
+      "published_at": "2026-12-27T11:22:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "gc-stars-2027-stage-races",
+      "headline": "Which early stage races will the GC stars pick in 2027?",
+      "summary": "A look at whether Vingegaard, Pogačar and the other Grand Tour leaders will start their seasons at Paris-Nice, Tirreno-Adriatico or the Volta a Catalunya.",
+      "link": "https://www.domestiquecycling.com/en/features/paris-nice-tirreno-or-catalunya-the-2027-stage-race-plans-of-vingegaard-pogacar-and-the-gc-stars/",
+      "source": "Domestique",
+      "published_at": "2026-12-27T11:00:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "verona-smaller-league",
+      "headline": "Carlos Verona predicts a smaller, F1-style top tier",
+      "summary": "Carlos Verona expects cycling to move towards a tighter elite league and discusses Juan Ayuso's difficult season.",
+      "link": "https://cyclinguptodate.com/cycling/we-are-probably-heading-towards-a-smaller-league-like-in-formula-1-carlos-verona-on-cyclings-future-and-juan-ayusos-struggles",
+      "source": "CyclingUpToDate",
+      "published_at": "2026-12-27T10:44:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "pogacar-no-cyclocross",
+      "headline": "Pogačar in no hurry to return to cyclocross",
+      "summary": "Tadej Pogačar says he has little appetite for racing in the cold, so a cyclocross outing is not on his agenda.",
+      "link": "https://www.domestiquecycling.com/en/news/i-really-dont-feel-like-racing-in-the-cold-tadej-pogacar-in-no-hurry-to-return-to-cyclocross/",
+      "source": "Domestique",
+      "published_at": "2026-12-27T10:20:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "pogacar-doughnuts",
+      "headline": "Pogačar hands out doughnuts to fans in Slovenia",
+      "summary": "The world champion played Santa at home, handing out festive treats to cycling fans.",
+      "link": "https://cyclinguptodate.com/cycling/tadej-pogacar-turns-into-santa-claus-as-he-hands-out-doughnuts-to-cycling-fans-in-slovenia",
+      "source": "CyclingUpToDate",
+      "published_at": "2026-12-27T09:49:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "races-of-2026",
+      "headline": "Cycling Weekly picks its races of 2026",
+      "summary": "Cycling Weekly writers look back at their standout races of the year, from the cobbles of northern France to the gravel of Tuscany.",
+      "link": "https://www.cyclingweekly.com/racing/historic-victories-photo-finishes-and-young-talent-shining-cycling-weeklys-races-of-2026",
+      "source": "Cycling Weekly",
+      "published_at": "2026-12-27T09:00:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "mvdp-skips-namur",
+      "headline": "Van der Poel explains skipping Namur despite his father’s wishes",
+      "summary": "Mathieu van der Poel stuck to his limited cross programme and passed on Namur, saying there was little point trying to change his mind.",
+      "link": "https://www.idlprocycling.com/idl-interviews/mathieu-van-der-poel-explains-why-he-wont-be-racing-in-namur-even-though-his-father-adrie-would-have-liked-him-to",
+      "source": "IDL Pro Cycling",
+      "published_at": "2026-12-27T08:39:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "mvdp-barrier-collapse",
+      "headline": "Van der Poel unhurt after advertising barrier collapses in Gavere",
+      "summary": "A sponsor barrier gave way near Van der Poel during the Gavere race, but he escaped without injury.",
+      "link": "https://www.domestiquecycling.com/en/news/van-der-poel-escapes-unscathed-as-advertising-barrier-collapses-in-gavere/",
+      "source": "Domestique",
+      "published_at": "2026-12-27T08:35:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
+      "id": "fisher-black-niewiadoma",
+      "headline": "Fisher-Black on teaming up with Niewiadoma-Phinney",
+      "summary": "Niamh Fisher-Black explains why her team wanted a second leader alongside Kasia Niewiadoma-Phinney and how she plans to keep progressing.",
+      "link": "https://www.domestiquecycling.com/en/news/we-needed-another-card-to-play-niamh-fisher-black-on-niewiadoma-phinney-and-keeping-the-flame-alive/",
+      "source": "Domestique",
+      "published_at": "2026-12-27T07:30:00Z",
+      "spoiler": false,
+      "race_name": null
     },
     {
       "id": "uae-2027-grand-tour-plan",
@@ -213,132 +433,22 @@
       "race_name": null
     },
     {
+      "id": "season-wild-weather",
+      "headline": "2026 was a season of extreme weather, and more is expected",
+      "summary": "Cycling Weekly reviews how heat, wildfires, hail and snow disrupted races in 2026 and why organisers face more of the same.",
+      "link": "https://www.cyclingweekly.com/racing/we-were-running-to-local-bars-for-ice-from-heat-to-hail-this-was-a-season-of-wild-weather-and-next-year-we-can-expect-more",
+      "source": "Cycling Weekly",
+      "published_at": "2026-12-26T08:00:00Z",
+      "spoiler": false,
+      "race_name": null
+    },
+    {
       "id": "politt-pogacar-life",
       "headline": "Politt wouldn't swap lives with Pogačar for a single day",
       "summary": "Nils Politt says the pressure and attention around his UAE teammate are too extreme to envy.",
       "link": "https://www.domestiquecycling.com/en/news/its-madness-nils-politt-explains-why-he-wouldnt-trade-places-with-tadej-pogacar-for-a-single-day/",
       "source": "Domestique",
       "published_at": "2026-12-26T07:45:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "vos-not-retiring",
-      "headline": "Marianne Vos, 39, has no plans to retire",
-      "summary": "Vos says her motivation is back and she is looking forward to another season.",
-      "link": "https://cyclingflash.com/news/marianne-vos-39-has-no-plans-to-retire-the-itch-is-back",
-      "source": "CyclingFlash",
-      "published_at": "2026-12-26T07:03:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "comebacks-2026",
-      "headline": "Six riders who returned from injury and illness in 2026",
-      "summary": "A feature on the riders who fought back from setbacks to reach the top this season.",
-      "link": "https://www.domestiquecycling.com/en/features/the-best-comebacks-of-2026-six-riders-who-returned-from-injury-and-illness-to-the-top/",
-      "source": "Domestique",
-      "published_at": "2026-12-25T17:00:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "froome-rival-crash-toll",
-      "headline": "Former Froome Tour rival on the lasting toll of his 2016 crash",
-      "summary": "A rider once seen as Chris Froome's main Tour challenger describes how a 2016 crash weighed on him for years.",
-      "link": "https://cyclinguptodate.com/cycling/for-a-few-years-it-really-weighed-heavily-on-me-he-was-once-chris-froomes-main-rival-at-the-tour-de-france-until-he-crashed-back-in-2016",
-      "source": "CyclingUpToDate",
-      "published_at": "2026-12-25T17:00:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "boogerd-would-dope-again",
-      "headline": "Boogerd says he would make the same choices again",
-      "summary": "Michael Boogerd, who admitted doping throughout his career, says he would do it all again in that era, echoing Lance Armstrong.",
-      "link": "https://www.idlprocycling.com/cycling/michael-boogerd-tells-the-same-story-as-lance-armstrong-if-i-did-it-all-over-again-id-do-it-just-the-same",
-      "source": "IDL Pro Cycling",
-      "published_at": "2026-12-25T15:32:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "lease-a-bike-2022-plan",
-      "headline": "Lease a Bike revisit their 2022 approach to beat Pogačar",
-      "summary": "A feature on how Vingegaard's team is returning to the methods of its 2022 Tour win.",
-      "link": "https://www.domestiquecycling.com/en/features/why-lease-a-bike-are-going-back-to-2022-in-their-bid-to-beat-pogacar/",
-      "source": "Domestique",
-      "published_at": "2026-12-25T15:30:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "van-aert-after-racing",
-      "headline": "Van Aert rules out a team car role after retirement",
-      "summary": "Wout van Aert hints his post-racing career may lie outside cycling and teases a surprise.",
-      "link": "https://www.domestiquecycling.com/en/news/van-aert-rules-out-team-car-future-as-he-teases-a-plot-twist-after-racing/",
-      "source": "Domestique",
-      "published_at": "2026-12-25T13:55:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "pieterse-short-winter",
-      "headline": "Pieterse explains her shorter cyclocross winter",
-      "summary": "Puck Pieterse says she is trying a different approach this winter with a reduced cyclocross programme.",
-      "link": "https://cyclingflash.com/news/puck-pieterse-explains-short-cyclocross-winter-this-winter-were-trying-something-different",
-      "source": "CyclingFlash",
-      "published_at": "2026-12-25T13:07:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "visma-domestique-tour-snub",
-      "headline": "Visma domestique reflects on missing the 2026 Tour",
-      "summary": "A Visma rider says domestiques were simply handed their schedules as he looks back on his Tour non-selection.",
-      "link": "https://cyclinguptodate.com/cycling/as-domestiques-were-simply-handed-our-schedule-visma-rider-reflects-on-2026-tour-de-france-non-selection",
-      "source": "CyclingUpToDate",
-      "published_at": "2026-12-25T12:14:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "worldtour-team-ages",
-      "headline": "Which WorldTour teams are getting younger and which are ageing",
-      "summary": "An analysis of squad age profiles across the WorldTour ahead of 2027.",
-      "link": "https://www.domestiquecycling.com/en/features/which-worldtour-teams-are-building-for-the-future-and-which-are-ageing/",
-      "source": "Domestique",
-      "published_at": "2026-12-25T11:55:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "rominger-profile",
-      "headline": "Tony Rominger: four Grand Tours, two Hour Records and one unmet dream",
-      "summary": "A profile of the Swiss star's career and the goal he never achieved.",
-      "link": "https://cyclinguptodate.com/cycling/tony-rominger-four-grand-tour-victories-two-hour-records-and-the-one-dream-he-never-fulfilled",
-      "source": "CyclingUpToDate",
-      "published_at": "2026-12-25T10:09:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "schleck-lidl-trek-promotion",
-      "headline": "Fränk Schleck says Lidl-Trek earned their promotion",
-      "summary": "Schleck praises the team's progress and Kasia Niewiadoma's impact.",
-      "link": "https://www.domestiquecycling.com/en/news/i-think-you-earn-this-position-frank-schleck-on-lidl-trek-promotion-and-niewiadomas-impact/",
-      "source": "Domestique",
-      "published_at": "2026-12-25T09:25:00Z",
-      "spoiler": false,
-      "race_name": null
-    },
-    {
-      "id": "del-toro-knee",
-      "headline": "Del Toro relieved as knee problems ease before 2027",
-      "summary": "Isaac del Toro says he finally feels free of the recurring knee trouble that hampered him.",
-      "link": "https://www.domestiquecycling.com/en/news/i-feel-like-i-have-no-limitations-now-isaac-del-toro-relieved-as-recurring-knee-problems-ease-ahead-of-2027/",
-      "source": "Domestique",
-      "published_at": "2026-12-25T08:15:00Z",
       "spoiler": false,
       "race_name": null
     }
