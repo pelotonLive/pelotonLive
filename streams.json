@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T06:39:19Z",
+  "generated_at": "2026-12-29T06:39:07Z",
   "races": [
     {
       "id": "cx-besancon-men",
@@ -8,7 +8,7 @@
       "stage": null,
       "category": "men",
       "start_at": "2026-12-29T14:10:00Z",
-      "finish_at": null,
+      "finish_at": "2026-12-29T15:10:00Z",
       "status": "scheduled",
       "streams": [
         {
@@ -20,21 +20,21 @@
           ],
           "cost": "free",
           "account_required": true,
-          "coverage_start_at": "2026-12-29T12:30:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.vrt.be/vrtmax/",
           "app_url": null
         },
         {
-          "id": "rtbf-auvio",
-          "broadcaster": "RTBF Auvio",
+          "id": "play-sports",
+          "broadcaster": "Play Sports",
           "country": "BE",
           "languages": [
-            "fr"
+            "nl"
           ],
-          "cost": "free",
+          "cost": "subscription",
           "account_required": true,
           "coverage_start_at": null,
-          "web_url": "https://auvio.rtbf.be/",
+          "web_url": "https://www.playsports.be/",
           "app_url": null
         },
         {
@@ -47,7 +47,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2026-12-29T12:30:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.pickx.be/",
           "app_url": null
         },
@@ -60,7 +60,7 @@
           ],
           "cost": "free",
           "account_required": false,
-          "coverage_start_at": "2026-12-29T14:10:00Z",
+          "coverage_start_at": null,
           "web_url": "https://nos.nl/live",
           "app_url": null
         },
@@ -73,7 +73,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2026-12-29T14:00:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.eurosport.nl/",
           "app_url": null
         },
@@ -86,7 +86,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2026-12-29T14:00:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.hbomax.com/",
           "app_url": null
         },
@@ -141,19 +141,6 @@
           "coverage_start_at": null,
           "web_url": "https://www.stan.com.au/sport",
           "app_url": null
-        },
-        {
-          "id": "raiplay",
-          "broadcaster": "RaiPlay",
-          "country": "IT",
-          "languages": [
-            "it"
-          ],
-          "cost": "free",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.raiplay.it/",
-          "app_url": null
         }
       ]
     },
@@ -163,7 +150,7 @@
       "stage": null,
       "category": "men",
       "start_at": "2026-12-30T19:00:00Z",
-      "finish_at": null,
+      "finish_at": "2026-12-30T20:00:00Z",
       "status": "scheduled",
       "streams": [
         {
@@ -180,6 +167,19 @@
           "app_url": null
         },
         {
+          "id": "play-sports",
+          "broadcaster": "Play Sports",
+          "country": "BE",
+          "languages": [
+            "nl"
+          ],
+          "cost": "subscription",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.playsports.be/",
+          "app_url": null
+        },
+        {
           "id": "pickx-sports",
           "broadcaster": "Pickx+ Sports 1",
           "country": "BE",
@@ -189,7 +189,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2026-12-30T18:45:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.pickx.be/",
           "app_url": null
         },
@@ -202,7 +202,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2026-12-30T18:55:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.eurosport.nl/",
           "app_url": null
         },
@@ -215,7 +215,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2026-12-30T18:57:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.hbomax.com/",
           "app_url": null
         },
@@ -275,11 +275,11 @@
     },
     {
       "id": "cx-baal-men",
-      "name": "X2O Badkamers Trofee Baal - GP Sven Nys",
+      "name": "X2O Badkamers Trofee Baal – GP Sven Nys",
       "stage": null,
       "category": "men",
       "start_at": "2027-01-01T14:00:00Z",
-      "finish_at": null,
+      "finish_at": "2027-01-01T15:00:00Z",
       "status": "scheduled",
       "streams": [
         {
@@ -291,7 +291,7 @@
           ],
           "cost": "free",
           "account_required": true,
-          "coverage_start_at": "2027-01-01T12:35:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.vrt.be/vrtmax/",
           "app_url": null
         },
@@ -304,7 +304,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2027-01-01T13:55:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.eurosport.nl/",
           "app_url": null
         },
@@ -317,7 +317,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2027-01-01T13:57:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.hbomax.com/",
           "app_url": null
         },
@@ -346,6 +346,19 @@
           "coverage_start_at": null,
           "web_url": "https://www.hbomax.com/",
           "app_url": null
+        },
+        {
+          "id": "hbo-max-us",
+          "broadcaster": "HBO Max",
+          "country": "US",
+          "languages": [
+            "en"
+          ],
+          "cost": "subscription",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.hbomax.com/",
+          "app_url": null
         }
       ]
     },
@@ -355,7 +368,7 @@
       "stage": null,
       "category": "men",
       "start_at": "2027-01-02T14:10:00Z",
-      "finish_at": null,
+      "finish_at": "2027-01-02T15:10:00Z",
       "status": "scheduled",
       "streams": [
         {
@@ -367,7 +380,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2027-01-02T13:35:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.playsports.be/",
           "app_url": null
         },
@@ -381,7 +394,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2027-01-02T12:15:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.pickx.be/",
           "app_url": null
         },
@@ -394,7 +407,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2027-01-02T14:05:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.eurosport.nl/",
           "app_url": null
         },
@@ -407,7 +420,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2027-01-02T14:07:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.hbomax.com/",
           "app_url": null
         },
@@ -471,7 +484,7 @@
       "stage": null,
       "category": "men",
       "start_at": "2027-01-03T14:10:00Z",
-      "finish_at": null,
+      "finish_at": "2027-01-03T15:10:00Z",
       "status": "scheduled",
       "streams": [
         {
@@ -483,21 +496,21 @@
           ],
           "cost": "free",
           "account_required": true,
-          "coverage_start_at": "2027-01-03T12:30:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.vrt.be/vrtmax/",
           "app_url": null
         },
         {
-          "id": "rtbf-auvio",
-          "broadcaster": "RTBF Auvio",
+          "id": "play-sports",
+          "broadcaster": "Play Sports",
           "country": "BE",
           "languages": [
-            "fr"
+            "nl"
           ],
-          "cost": "free",
+          "cost": "subscription",
           "account_required": true,
           "coverage_start_at": null,
-          "web_url": "https://auvio.rtbf.be/",
+          "web_url": "https://www.playsports.be/",
           "app_url": null
         },
         {
@@ -510,7 +523,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2027-01-03T12:30:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.pickx.be/",
           "app_url": null
         },
@@ -523,7 +536,7 @@
           ],
           "cost": "free",
           "account_required": false,
-          "coverage_start_at": "2027-01-03T14:10:00Z",
+          "coverage_start_at": null,
           "web_url": "https://nos.nl/live",
           "app_url": null
         },
@@ -536,7 +549,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2027-01-03T14:00:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.eurosport.nl/",
           "app_url": null
         },
@@ -549,7 +562,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": "2027-01-03T14:00:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.hbomax.com/",
           "app_url": null
         },
@@ -603,19 +616,6 @@
           "account_required": true,
           "coverage_start_at": null,
           "web_url": "https://www.stan.com.au/sport",
-          "app_url": null
-        },
-        {
-          "id": "raiplay",
-          "broadcaster": "RaiPlay",
-          "country": "IT",
-          "languages": [
-            "it"
-          ],
-          "cost": "free",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.raiplay.it/",
           "app_url": null
         }
       ]
