@@ -1,149 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T06:39:07Z",
+  "generated_at": "2026-12-30T06:44:35Z",
   "races": [
-    {
-      "id": "cx-besancon-men",
-      "name": "UCI Cyclo-cross World Cup Besançon",
-      "stage": null,
-      "category": "men",
-      "start_at": "2026-12-29T14:10:00Z",
-      "finish_at": "2026-12-29T15:10:00Z",
-      "status": "scheduled",
-      "streams": [
-        {
-          "id": "vrt-max",
-          "broadcaster": "VRT MAX (VRT 1 / Canvas / Sporza)",
-          "country": "BE",
-          "languages": [
-            "nl"
-          ],
-          "cost": "free",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.vrt.be/vrtmax/",
-          "app_url": null
-        },
-        {
-          "id": "play-sports",
-          "broadcaster": "Play Sports",
-          "country": "BE",
-          "languages": [
-            "nl"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.playsports.be/",
-          "app_url": null
-        },
-        {
-          "id": "pickx-sports",
-          "broadcaster": "Pickx+ Sports 1",
-          "country": "BE",
-          "languages": [
-            "nl",
-            "fr"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.pickx.be/",
-          "app_url": null
-        },
-        {
-          "id": "nos",
-          "broadcaster": "NOS",
-          "country": "NL",
-          "languages": [
-            "nl"
-          ],
-          "cost": "free",
-          "account_required": false,
-          "coverage_start_at": null,
-          "web_url": "https://nos.nl/live",
-          "app_url": null
-        },
-        {
-          "id": "eurosport-nl",
-          "broadcaster": "Eurosport 1",
-          "country": "NL",
-          "languages": [
-            "nl"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.eurosport.nl/",
-          "app_url": null
-        },
-        {
-          "id": "hbo-max-nl",
-          "broadcaster": "HBO Max",
-          "country": "NL",
-          "languages": [
-            "nl"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.hbomax.com/",
-          "app_url": null
-        },
-        {
-          "id": "tnt-sports",
-          "broadcaster": "TNT Sports",
-          "country": "GB",
-          "languages": [
-            "en"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.tntsports.co.uk/",
-          "app_url": null
-        },
-        {
-          "id": "hbo-max-gb",
-          "broadcaster": "HBO Max",
-          "country": "GB",
-          "languages": [
-            "en"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.hbomax.com/",
-          "app_url": null
-        },
-        {
-          "id": "flobikes",
-          "broadcaster": "FloBikes",
-          "country": "US",
-          "languages": [
-            "en"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.flobikes.com/",
-          "app_url": null
-        },
-        {
-          "id": "stan-sport",
-          "broadcaster": "Stan Sport",
-          "country": "AU",
-          "languages": [
-            "en"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.stan.com.au/sport",
-          "app_url": null
-        }
-      ]
-    },
     {
       "id": "cx-diegem-men",
       "name": "Telenet Superprestige Diegem",
@@ -155,47 +13,20 @@
       "streams": [
         {
           "id": "vrt-max",
-          "broadcaster": "VRT MAX (VRT 1 / Canvas / Sporza)",
+          "broadcaster": "VRT MAX (VRT 1 / Sporza)",
           "country": "BE",
           "languages": [
             "nl"
           ],
           "cost": "free",
           "account_required": true,
-          "coverage_start_at": "2026-12-30T17:20:00Z",
+          "coverage_start_at": null,
           "web_url": "https://www.vrt.be/vrtmax/",
           "app_url": null
         },
         {
-          "id": "play-sports",
-          "broadcaster": "Play Sports",
-          "country": "BE",
-          "languages": [
-            "nl"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.playsports.be/",
-          "app_url": null
-        },
-        {
-          "id": "pickx-sports",
-          "broadcaster": "Pickx+ Sports 1",
-          "country": "BE",
-          "languages": [
-            "nl",
-            "fr"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.pickx.be/",
-          "app_url": null
-        },
-        {
           "id": "eurosport-nl",
-          "broadcaster": "Eurosport 1",
+          "broadcaster": "Eurosport",
           "country": "NL",
           "languages": [
             "nl"
@@ -234,14 +65,14 @@
         },
         {
           "id": "tnt-sports",
-          "broadcaster": "TNT Sports",
+          "broadcaster": "TNT Sports (TNT Sports 2)",
           "country": "GB",
           "languages": [
             "en"
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2026-12-30T19:00:00Z",
           "web_url": "https://www.tntsports.co.uk/",
           "app_url": null
         },
@@ -270,6 +101,19 @@
           "coverage_start_at": null,
           "web_url": "https://www.flobikes.com/",
           "app_url": null
+        },
+        {
+          "id": "hbo-max-us",
+          "broadcaster": "HBO Max",
+          "country": "US",
+          "languages": [
+            "en"
+          ],
+          "cost": "subscription",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.hbomax.com/",
+          "app_url": null
         }
       ]
     },
@@ -284,7 +128,7 @@
       "streams": [
         {
           "id": "vrt-max",
-          "broadcaster": "VRT MAX (VRT 1 / Canvas / Sporza)",
+          "broadcaster": "VRT MAX (VRT 1 / Sporza)",
           "country": "BE",
           "languages": [
             "nl"
@@ -297,7 +141,7 @@
         },
         {
           "id": "eurosport-nl",
-          "broadcaster": "Eurosport 1",
+          "broadcaster": "Eurosport",
           "country": "NL",
           "languages": [
             "nl"
@@ -323,14 +167,14 @@
         },
         {
           "id": "tnt-sports",
-          "broadcaster": "TNT Sports",
+          "broadcaster": "TNT Sports (TNT Sports 1)",
           "country": "GB",
           "languages": [
             "en"
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2027-01-01T14:00:00Z",
           "web_url": "https://www.tntsports.co.uk/",
           "app_url": null
         },
@@ -348,6 +192,19 @@
           "app_url": null
         },
         {
+          "id": "flobikes",
+          "broadcaster": "FloBikes",
+          "country": "US",
+          "languages": [
+            "en"
+          ],
+          "cost": "subscription",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.flobikes.com/",
+          "app_url": null
+        },
+        {
           "id": "hbo-max-us",
           "broadcaster": "HBO Max",
           "country": "US",
@@ -361,6 +218,16 @@
           "app_url": null
         }
       ]
+    },
+    {
+      "id": "cx-petange-men",
+      "name": "Grand Prix du Nouvel An Pétange",
+      "stage": null,
+      "category": "men",
+      "start_at": null,
+      "finish_at": null,
+      "status": "cancelled",
+      "streams": []
     },
     {
       "id": "cx-gullegem-men",
@@ -386,7 +253,7 @@
         },
         {
           "id": "pickx-sports",
-          "broadcaster": "Pickx+ Sports 1",
+          "broadcaster": "Pickx+ Sports",
           "country": "BE",
           "languages": [
             "nl",
@@ -400,7 +267,7 @@
         },
         {
           "id": "eurosport-nl",
-          "broadcaster": "Eurosport 1",
+          "broadcaster": "Eurosport",
           "country": "NL",
           "languages": [
             "nl"
@@ -439,14 +306,14 @@
         },
         {
           "id": "tnt-sports",
-          "broadcaster": "TNT Sports",
+          "broadcaster": "TNT Sports (TNT Sports 3)",
           "country": "GB",
           "languages": [
             "en"
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2027-01-02T14:00:00Z",
           "web_url": "https://www.tntsports.co.uk/",
           "app_url": null
         },
@@ -474,6 +341,19 @@
           "account_required": true,
           "coverage_start_at": null,
           "web_url": "https://www.flobikes.com/",
+          "app_url": null
+        },
+        {
+          "id": "hbo-max-us",
+          "broadcaster": "HBO Max",
+          "country": "US",
+          "languages": [
+            "en"
+          ],
+          "cost": "subscription",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.hbomax.com/",
           "app_url": null
         }
       ]
@@ -489,7 +369,7 @@
       "streams": [
         {
           "id": "vrt-max",
-          "broadcaster": "VRT MAX (VRT 1 / Canvas / Sporza)",
+          "broadcaster": "VRT MAX (VRT 1 / Sporza)",
           "country": "BE",
           "languages": [
             "nl"
@@ -501,35 +381,21 @@
           "app_url": null
         },
         {
-          "id": "play-sports",
-          "broadcaster": "Play Sports",
+          "id": "rtbf-auvio",
+          "broadcaster": "RTBF Auvio",
           "country": "BE",
           "languages": [
-            "nl"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.playsports.be/",
-          "app_url": null
-        },
-        {
-          "id": "pickx-sports",
-          "broadcaster": "Pickx+ Sports 1",
-          "country": "BE",
-          "languages": [
-            "nl",
             "fr"
           ],
-          "cost": "subscription",
+          "cost": "free",
           "account_required": true,
           "coverage_start_at": null,
-          "web_url": "https://www.pickx.be/",
+          "web_url": "https://auvio.rtbf.be/",
           "app_url": null
         },
         {
           "id": "nos",
-          "broadcaster": "NOS",
+          "broadcaster": "NOS (NPO Start)",
           "country": "NL",
           "languages": [
             "nl"
@@ -541,41 +407,15 @@
           "app_url": null
         },
         {
-          "id": "eurosport-nl",
-          "broadcaster": "Eurosport 1",
-          "country": "NL",
-          "languages": [
-            "nl"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.eurosport.nl/",
-          "app_url": null
-        },
-        {
-          "id": "hbo-max-nl",
-          "broadcaster": "HBO Max",
-          "country": "NL",
-          "languages": [
-            "nl"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.hbomax.com/",
-          "app_url": null
-        },
-        {
           "id": "tnt-sports",
-          "broadcaster": "TNT Sports",
+          "broadcaster": "TNT Sports (TNT Sports 4)",
           "country": "GB",
           "languages": [
             "en"
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2027-01-03T14:00:00Z",
           "web_url": "https://www.tntsports.co.uk/",
           "app_url": null
         },
@@ -606,6 +446,19 @@
           "app_url": null
         },
         {
+          "id": "hbo-max-us",
+          "broadcaster": "HBO Max",
+          "country": "US",
+          "languages": [
+            "en"
+          ],
+          "cost": "subscription",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.hbomax.com/",
+          "app_url": null
+        },
+        {
           "id": "stan-sport",
           "broadcaster": "Stan Sport",
           "country": "AU",
@@ -616,6 +469,58 @@
           "account_required": true,
           "coverage_start_at": null,
           "web_url": "https://www.stan.com.au/sport",
+          "app_url": null
+        },
+        {
+          "id": "raiplay",
+          "broadcaster": "RaiPlay",
+          "country": "IT",
+          "languages": [
+            "it"
+          ],
+          "cost": "free",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.raiplay.it/",
+          "app_url": null
+        },
+        {
+          "id": "play-srf",
+          "broadcaster": "Play SRF",
+          "country": "CH",
+          "languages": [
+            "de"
+          ],
+          "cost": "free",
+          "account_required": false,
+          "coverage_start_at": null,
+          "web_url": "https://www.srf.ch/play/",
+          "app_url": null
+        },
+        {
+          "id": "play-rts",
+          "broadcaster": "Play RTS",
+          "country": "CH",
+          "languages": [
+            "fr"
+          ],
+          "cost": "free",
+          "account_required": false,
+          "coverage_start_at": null,
+          "web_url": "https://www.rts.ch/play/",
+          "app_url": null
+        },
+        {
+          "id": "play-rsi",
+          "broadcaster": "Play RSI",
+          "country": "CH",
+          "languages": [
+            "it"
+          ],
+          "cost": "free",
+          "account_required": false,
+          "coverage_start_at": null,
+          "web_url": "https://www.rsi.ch/play/",
           "app_url": null
         }
       ]
