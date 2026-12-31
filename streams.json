@@ -1,121 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T06:44:35Z",
+  "generated_at": "2026-12-31T06:42:55Z",
   "races": [
     {
-      "id": "cx-diegem-men",
-      "name": "Telenet Superprestige Diegem",
+      "id": "cx-petange-men",
+      "name": "Grand Prix du Nouvel An Pétange",
       "stage": null,
       "category": "men",
-      "start_at": "2026-12-30T19:00:00Z",
-      "finish_at": "2026-12-30T20:00:00Z",
-      "status": "scheduled",
-      "streams": [
-        {
-          "id": "vrt-max",
-          "broadcaster": "VRT MAX (VRT 1 / Sporza)",
-          "country": "BE",
-          "languages": [
-            "nl"
-          ],
-          "cost": "free",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.vrt.be/vrtmax/",
-          "app_url": null
-        },
-        {
-          "id": "eurosport-nl",
-          "broadcaster": "Eurosport",
-          "country": "NL",
-          "languages": [
-            "nl"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.eurosport.nl/",
-          "app_url": null
-        },
-        {
-          "id": "hbo-max-nl",
-          "broadcaster": "HBO Max",
-          "country": "NL",
-          "languages": [
-            "nl"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.hbomax.com/",
-          "app_url": null
-        },
-        {
-          "id": "eurosport-fr",
-          "broadcaster": "Eurosport",
-          "country": "FR",
-          "languages": [
-            "fr"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.eurosport.fr/",
-          "app_url": null
-        },
-        {
-          "id": "tnt-sports",
-          "broadcaster": "TNT Sports (TNT Sports 2)",
-          "country": "GB",
-          "languages": [
-            "en"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": "2026-12-30T19:00:00Z",
-          "web_url": "https://www.tntsports.co.uk/",
-          "app_url": null
-        },
-        {
-          "id": "hbo-max-gb",
-          "broadcaster": "HBO Max",
-          "country": "GB",
-          "languages": [
-            "en"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.hbomax.com/",
-          "app_url": null
-        },
-        {
-          "id": "flobikes",
-          "broadcaster": "FloBikes",
-          "country": "US",
-          "languages": [
-            "en"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.flobikes.com/",
-          "app_url": null
-        },
-        {
-          "id": "hbo-max-us",
-          "broadcaster": "HBO Max",
-          "country": "US",
-          "languages": [
-            "en"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.hbomax.com/",
-          "app_url": null
-        }
-      ]
+      "start_at": null,
+      "finish_at": null,
+      "status": "cancelled",
+      "streams": []
     },
     {
       "id": "cx-baal-men",
@@ -218,16 +113,6 @@
           "app_url": null
         }
       ]
-    },
-    {
-      "id": "cx-petange-men",
-      "name": "Grand Prix du Nouvel An Pétange",
-      "stage": null,
-      "category": "men",
-      "start_at": null,
-      "finish_at": null,
-      "status": "cancelled",
-      "streams": []
     },
     {
       "id": "cx-gullegem-men",
