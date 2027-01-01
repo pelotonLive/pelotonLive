@@ -1,17 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T06:42:55Z",
+  "generated_at": "2027-01-01T06:40:16Z",
   "races": [
-    {
-      "id": "cx-petange-men",
-      "name": "Grand Prix du Nouvel An Pétange",
-      "stage": null,
-      "category": "men",
-      "start_at": null,
-      "finish_at": null,
-      "status": "cancelled",
-      "streams": []
-    },
     {
       "id": "cx-baal-men",
       "name": "X2O Badkamers Trofee Baal – GP Sven Nys",
@@ -23,14 +13,14 @@
       "streams": [
         {
           "id": "vrt-max",
-          "broadcaster": "VRT MAX (VRT 1 / Sporza)",
+          "broadcaster": "VRT MAX (VRT Canvas / Sporza)",
           "country": "BE",
           "languages": [
             "nl"
           ],
           "cost": "free",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2027-01-01T13:50:00Z",
           "web_url": "https://www.vrt.be/vrtmax/",
           "app_url": null
         },
@@ -43,7 +33,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2027-01-01T14:00:00Z",
           "web_url": "https://www.eurosport.nl/",
           "app_url": null
         },
@@ -56,7 +46,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2027-01-01T13:57:00Z",
           "web_url": "https://www.hbomax.com/",
           "app_url": null
         },
@@ -159,7 +149,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2027-01-02T14:00:00Z",
           "web_url": "https://www.eurosport.nl/",
           "app_url": null
         },
@@ -172,7 +162,7 @@
           ],
           "cost": "subscription",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2027-01-02T14:00:00Z",
           "web_url": "https://www.hbomax.com/",
           "app_url": null
         },
@@ -261,7 +251,7 @@
           ],
           "cost": "free",
           "account_required": true,
-          "coverage_start_at": null,
+          "coverage_start_at": "2027-01-03T12:30:00Z",
           "web_url": "https://www.vrt.be/vrtmax/",
           "app_url": null
         },
@@ -287,8 +277,34 @@
           ],
           "cost": "free",
           "account_required": false,
-          "coverage_start_at": null,
+          "coverage_start_at": "2027-01-03T14:10:00Z",
           "web_url": "https://nos.nl/live",
+          "app_url": null
+        },
+        {
+          "id": "eurosport-nl",
+          "broadcaster": "Eurosport",
+          "country": "NL",
+          "languages": [
+            "nl"
+          ],
+          "cost": "subscription",
+          "account_required": true,
+          "coverage_start_at": "2027-01-03T14:00:00Z",
+          "web_url": "https://www.eurosport.nl/",
+          "app_url": null
+        },
+        {
+          "id": "hbo-max-nl",
+          "broadcaster": "HBO Max",
+          "country": "NL",
+          "languages": [
+            "nl"
+          ],
+          "cost": "subscription",
+          "account_required": true,
+          "coverage_start_at": "2027-01-03T14:00:00Z",
+          "web_url": "https://www.hbomax.com/",
           "app_url": null
         },
         {
@@ -409,6 +425,112 @@
           "app_url": null
         }
       ]
+    },
+    {
+      "id": "nc-australia-itt-women",
+      "name": "Australian National Road Championships – Time Trial",
+      "stage": null,
+      "category": "women",
+      "start_at": "2027-01-07T05:30:00Z",
+      "finish_at": "2027-01-07T07:00:00Z",
+      "status": "scheduled",
+      "streams": [
+        {
+          "id": "sbs-on-demand",
+          "broadcaster": "SBS On Demand",
+          "country": "AU",
+          "languages": [
+            "en"
+          ],
+          "cost": "free",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.sbs.com.au/ondemand/",
+          "app_url": null
+        }
+      ]
+    },
+    {
+      "id": "nc-australia-itt-men",
+      "name": "Australian National Road Championships – Time Trial",
+      "stage": null,
+      "category": "men",
+      "start_at": "2027-01-07T06:40:00Z",
+      "finish_at": "2027-01-07T08:32:00Z",
+      "status": "scheduled",
+      "streams": [
+        {
+          "id": "sbs-on-demand",
+          "broadcaster": "SBS On Demand",
+          "country": "AU",
+          "languages": [
+            "en"
+          ],
+          "cost": "free",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.sbs.com.au/ondemand/",
+          "app_url": null
+        }
+      ]
+    },
+    {
+      "id": "nc-australia-crit-women",
+      "name": "Australian National Road Championships – Criterium",
+      "stage": null,
+      "category": "women",
+      "start_at": "2027-01-08T08:35:00Z",
+      "finish_at": "2027-01-08T09:40:00Z",
+      "status": "scheduled",
+      "streams": [
+        {
+          "id": "sbs-on-demand",
+          "broadcaster": "SBS On Demand",
+          "country": "AU",
+          "languages": [
+            "en"
+          ],
+          "cost": "free",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.sbs.com.au/ondemand/",
+          "app_url": null
+        }
+      ]
+    },
+    {
+      "id": "nc-australia-crit-men",
+      "name": "Australian National Road Championships – Criterium",
+      "stage": null,
+      "category": "men",
+      "start_at": "2027-01-08T10:00:00Z",
+      "finish_at": "2027-01-08T11:15:00Z",
+      "status": "scheduled",
+      "streams": [
+        {
+          "id": "sbs-on-demand",
+          "broadcaster": "SBS On Demand",
+          "country": "AU",
+          "languages": [
+            "en"
+          ],
+          "cost": "free",
+          "account_required": true,
+          "coverage_start_at": null,
+          "web_url": "https://www.sbs.com.au/ondemand/",
+          "app_url": null
+        }
+      ]
+    },
+    {
+      "id": "cx-petange-men",
+      "name": "Grand Prix du Nouvel An Pétange",
+      "stage": null,
+      "category": "men",
+      "start_at": null,
+      "finish_at": null,
+      "status": "cancelled",
+      "streams": []
     }
   ]
 }
