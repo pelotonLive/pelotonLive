@@ -1,109 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T06:40:16Z",
+  "generated_at": "2027-01-02T06:55:00Z",
   "races": [
-    {
-      "id": "cx-baal-men",
-      "name": "X2O Badkamers Trofee Baal – GP Sven Nys",
-      "stage": null,
-      "category": "men",
-      "start_at": "2027-01-01T14:00:00Z",
-      "finish_at": "2027-01-01T15:00:00Z",
-      "status": "scheduled",
-      "streams": [
-        {
-          "id": "vrt-max",
-          "broadcaster": "VRT MAX (VRT Canvas / Sporza)",
-          "country": "BE",
-          "languages": [
-            "nl"
-          ],
-          "cost": "free",
-          "account_required": true,
-          "coverage_start_at": "2027-01-01T13:50:00Z",
-          "web_url": "https://www.vrt.be/vrtmax/",
-          "app_url": null
-        },
-        {
-          "id": "eurosport-nl",
-          "broadcaster": "Eurosport",
-          "country": "NL",
-          "languages": [
-            "nl"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": "2027-01-01T14:00:00Z",
-          "web_url": "https://www.eurosport.nl/",
-          "app_url": null
-        },
-        {
-          "id": "hbo-max-nl",
-          "broadcaster": "HBO Max",
-          "country": "NL",
-          "languages": [
-            "nl"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": "2027-01-01T13:57:00Z",
-          "web_url": "https://www.hbomax.com/",
-          "app_url": null
-        },
-        {
-          "id": "tnt-sports",
-          "broadcaster": "TNT Sports (TNT Sports 1)",
-          "country": "GB",
-          "languages": [
-            "en"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": "2027-01-01T14:00:00Z",
-          "web_url": "https://www.tntsports.co.uk/",
-          "app_url": null
-        },
-        {
-          "id": "hbo-max-gb",
-          "broadcaster": "HBO Max",
-          "country": "GB",
-          "languages": [
-            "en"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.hbomax.com/",
-          "app_url": null
-        },
-        {
-          "id": "flobikes",
-          "broadcaster": "FloBikes",
-          "country": "US",
-          "languages": [
-            "en"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.flobikes.com/",
-          "app_url": null
-        },
-        {
-          "id": "hbo-max-us",
-          "broadcaster": "HBO Max",
-          "country": "US",
-          "languages": [
-            "en"
-          ],
-          "cost": "subscription",
-          "account_required": true,
-          "coverage_start_at": null,
-          "web_url": "https://www.hbomax.com/",
-          "app_url": null
-        }
-      ]
-    },
     {
       "id": "cx-gullegem-men",
       "name": "Telenet Superprestige Gullegem",
@@ -521,16 +419,6 @@
           "app_url": null
         }
       ]
-    },
-    {
-      "id": "cx-petange-men",
-      "name": "Grand Prix du Nouvel An Pétange",
-      "stage": null,
-      "category": "men",
-      "start_at": null,
-      "finish_at": null,
-      "status": "cancelled",
-      "streams": []
     }
   ]
 }
